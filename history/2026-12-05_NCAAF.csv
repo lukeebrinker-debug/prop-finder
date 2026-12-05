@@ -1,0 +1,31 @@
+sport,game,start,player,stat,fair,book_line,books,over_if_pp_at_or_below,under_if_pp_at_or_above,agreement,spread
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Ty Dieffenbach,PASS TDS,0.4,0.5,3,0.0,1.0,MED,0.01
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,PASS TDS,1.6,1.5,3,1.0,2.0,MED,0.04
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,PASS YDS,221.5,221.5,3,207.5,235.5,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Ty Dieffenbach,PASS YDS,159.5,159.5,3,149.0,170.0,MED,2.36
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Brock Schott,REC YDS,12.6,12.5,3,9.5,15.5,MED,0.18
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Aidan Mizell,REC YDS,29.5,29.5,3,24.5,34.5,MED,0.07
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Shazz Preston,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.16
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Wayne Knight,REC YDS,15.5,15.5,3,12.0,19.0,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Brian Rowe Jr.,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Nick Marsh,REC YDS,61.5,61.5,3,52.5,70.5,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Semaj Morgan,REC YDS,46.5,46.5,3,39.5,53.5,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Tyler Morris,REC YDS,10.6,10.5,3,8.0,13.5,MED,0.14
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Charlie Becker,REC YDS,93.5,93.5,3,80.5,106.5,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Wayne Knight,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,0.32
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Anthony Woods,RUSH YDS,18.2,18.5,3,15.0,21.5,MED,0.16
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Turbo Richard,RUSH YDS,47.5,47.5,3,41.5,53.5,MED,2.53
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,RUSH YDS,6.5,6.5,3,4.5,8.5,MED,0.0
+NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Lee Beebe Jr.,RUSH YDS,48.5,48.5,3,42.5,54.5,MED,0.47
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,PASS TDS,1.4,1.5,3,1.0,2.0,MED,0.0
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,PASS YDS,216.5,216.5,4,203.0,230.0,MED,0.29
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Brandon Young Jr.,REC YDS,22.8,23.0,4,18.5,27.0,MED,0.17
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Baron Tipton,REC YDS,13.5,13.5,3,10.5,16.5,MED,0.0
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Justin Stevenson,REC YDS,55.5,55.5,3,47.5,63.5,MED,0.38
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Dalton Carnes,REC YDS,14.5,14.5,3,11.5,17.5,MED,0.9
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,David Amador II,REC YDS,46.6,47.0,4,39.5,54.0,MED,0.41
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,AJ Wilson,REC YDS,29.5,29.5,4,24.5,34.5,MED,1.23
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Mekhi Anderson,REC YDS,29.5,29.5,4,24.5,34.5,MED,0.07
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Max Reese,REC YDS,25.5,25.5,3,21.0,30.0,MED,0.54
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Jahiem White,RUSH YDS,86.5,86.5,3,76.5,96.5,MED,0.0
+NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,RUSH YDS,7.5,7.5,3,5.5,9.5,MED,0.0
