@@ -1,31 +1,125 @@
 sport,game,start,player,stat,fair,book_line,books,over_if_pp_at_or_below,under_if_pp_at_or_above,agreement,spread
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Ty Dieffenbach,PASS TDS,0.4,0.5,3,0.0,1.0,MED,0.01
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,PASS TDS,1.6,1.5,3,1.0,2.0,MED,0.04
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,PASS YDS,221.5,221.5,3,207.5,235.5,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Ty Dieffenbach,PASS YDS,159.5,159.5,3,149.0,170.0,MED,2.36
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Brock Schott,REC YDS,12.6,12.5,3,9.5,15.5,MED,0.18
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Aidan Mizell,REC YDS,29.5,29.5,3,24.5,34.5,MED,0.07
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Shazz Preston,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.16
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Wayne Knight,REC YDS,15.5,15.5,3,12.0,19.0,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Brian Rowe Jr.,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Nick Marsh,REC YDS,61.5,61.5,3,52.5,70.5,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Semaj Morgan,REC YDS,46.5,46.5,3,39.5,53.5,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Tyler Morris,REC YDS,10.6,10.5,3,8.0,13.5,MED,0.14
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Charlie Becker,REC YDS,93.5,93.5,3,80.5,106.5,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Wayne Knight,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,0.32
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Anthony Woods,RUSH YDS,18.2,18.5,3,15.0,21.5,MED,0.16
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Turbo Richard,RUSH YDS,47.5,47.5,3,41.5,53.5,MED,2.53
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Josh Hoover,RUSH YDS,6.5,6.5,3,4.5,8.5,MED,0.0
-NCAAF,UCLA Bruins @ Indiana Hoosiers,2026-12-06T01:00:00Z,Lee Beebe Jr.,RUSH YDS,48.5,48.5,3,42.5,54.5,MED,0.47
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,PASS TDS,1.4,1.5,3,1.0,2.0,MED,0.0
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,PASS YDS,216.5,216.5,4,203.0,230.0,MED,0.29
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Brandon Young Jr.,REC YDS,22.8,23.0,4,18.5,27.0,MED,0.17
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Baron Tipton,REC YDS,13.5,13.5,3,10.5,16.5,MED,0.0
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Justin Stevenson,REC YDS,55.5,55.5,3,47.5,63.5,MED,0.38
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Dalton Carnes,REC YDS,14.5,14.5,3,11.5,17.5,MED,0.9
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,David Amador II,REC YDS,46.6,47.0,4,39.5,54.0,MED,0.41
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,AJ Wilson,REC YDS,29.5,29.5,4,24.5,34.5,MED,1.23
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Mekhi Anderson,REC YDS,29.5,29.5,4,24.5,34.5,MED,0.07
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Max Reese,REC YDS,25.5,25.5,3,21.0,30.0,MED,0.54
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Jahiem White,RUSH YDS,86.5,86.5,3,76.5,96.5,MED,0.0
-NCAAF,North Texas Mean Green @ UTSA Roadrunners,2026-12-06T01:00:00Z,Owen McCown,RUSH YDS,7.5,7.5,3,5.5,9.5,MED,0.0
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,C.J. Stroud,PASS TDS,1.1,1.5,6,0.5,1.5,HIGH,0.05
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Mason Rudolph,PASS TDS,0.7,0.5,6,0.5,1.0,HIGH,0.01
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,C.J. Stroud,PASS YDS,219.2,217.5,12,205.5,233.0,HIGH,3.58
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Mason Rudolph,PASS YDS,159.7,159.5,12,149.0,170.0,HIGH,5.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Nico Collins,REC YDS,58.0,58.0,10,49.5,66.5,HIGH,1.01
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,DK Metcalf,REC YDS,31.3,31.5,10,26.0,36.5,HIGH,1.11
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Tank Dell,REC YDS,30.1,30.0,6,25.0,35.0,HIGH,0.74
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Dalton Schultz,REC YDS,23.9,23.5,6,19.5,28.0,HIGH,0.42
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Xavier Hutchinson,REC YDS,24.0,24.5,6,19.5,28.5,HIGH,0.86
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Marvin Harrison Jr.,REC YDS,22.2,22.5,6,18.0,26.5,HIGH,0.19
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Germie Bernard,REC YDS,23.1,23.0,6,19.0,27.5,HIGH,0.67
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Pat Freiermuth,REC YDS,15.6,15.5,6,12.0,19.0,HIGH,0.52
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Jaylen Warren,REC YDS,15.3,15.5,6,12.0,18.5,HIGH,0.52
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Michael Pittman Jr.,REC YDS,15.1,15.5,6,12.0,18.5,HIGH,0.62
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Darnell Washington,REC YDS,12.7,12.5,6,9.5,15.5,HIGH,0.85
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Woody Marks,REC YDS,11.1,11.5,6,8.5,14.0,HIGH,0.4
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,David Montgomery,REC YDS,9.5,9.5,6,7.0,12.0,HIGH,0.44
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Rico Dowdle,REC YDS,8.5,8.5,6,6.0,11.0,HIGH,0.08
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Roman Wilson,REC YDS,4.0,4.5,5,2.0,6.0,MED,1.31
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Nico Collins,RECEPTIONS,4.4,4.5,5,3.5,5.0,HIGH,0.07
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,DK Metcalf,RECEPTIONS,2.5,2.5,5,2.0,3.0,HIGH,0.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Germie Bernard,RECEPTIONS,2.6,2.5,5,2.0,3.0,HIGH,0.04
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Dalton Schultz,RECEPTIONS,2.5,2.5,5,2.0,3.0,HIGH,0.04
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Xavier Hutchinson,RECEPTIONS,2.4,2.5,5,2.0,3.0,HIGH,0.06
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Jaylen Warren,RECEPTIONS,2.5,2.5,5,2.0,3.0,HIGH,0.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Tank Dell,RECEPTIONS,2.5,2.5,5,2.0,3.0,HIGH,0.04
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Woody Marks,RECEPTIONS,2.1,2.5,4,1.5,2.5,MED,0.11
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Marvin Harrison Jr.,RECEPTIONS,1.8,1.5,5,1.5,2.5,HIGH,0.02
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Pat Freiermuth,RECEPTIONS,1.8,1.5,5,1.5,2.5,HIGH,0.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Michael Pittman Jr.,RECEPTIONS,1.6,1.5,5,1.0,2.0,HIGH,0.07
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Rico Dowdle,RECEPTIONS,1.7,1.5,5,1.0,2.0,HIGH,0.05
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,David Montgomery,RECEPTIONS,1.6,1.5,5,1.0,2.0,HIGH,0.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Darnell Washington,RECEPTIONS,1.3,1.5,4,1.0,2.0,MED,0.04
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Roman Wilson,RECEPTIONS,0.6,0.5,4,0.0,1.0,MED,0.03
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Jaylen Warren,RUSH YDS,60.6,60.5,10,53.0,68.0,HIGH,0.88
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,David Montgomery,RUSH YDS,40.6,40.5,10,35.0,46.0,HIGH,0.57
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Rico Dowdle,RUSH YDS,38.5,38.5,10,33.5,43.5,HIGH,1.13
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Woody Marks,RUSH YDS,25.5,25.5,10,21.5,29.5,HIGH,0.95
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,C.J. Stroud,RUSH YDS,12.5,12.5,6,10.0,15.0,HIGH,0.28
+NFL,Houston Texans @ Pittsburgh Steelers,2026-12-07T01:20:00Z,Mason Rudolph,RUSH YDS,5.7,5.5,6,4.0,7.5,HIGH,0.46
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Sam Darnold,PASS TDS,2.0,2.0,6,1.5,2.5,HIGH,0.01
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Dak Prescott,PASS TDS,1.4,1.5,6,1.0,2.0,HIGH,0.03
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Dak Prescott,PASS YDS,252.5,252.5,12,237.0,268.0,HIGH,2.25
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Sam Darnold,PASS YDS,245.5,245.5,12,230.5,260.5,HIGH,1.93
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Jaxon Smith-Njigba,REC YDS,113.0,112.5,10,98.0,128.0,HIGH,4.78
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,CeeDee Lamb,REC YDS,84.5,84.5,10,73.0,96.0,HIGH,3.72
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,George Pickens,REC YDS,63.0,63.5,10,54.0,72.0,HIGH,1.84
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Cooper Kupp,REC YDS,26.1,25.5,6,21.5,30.5,HIGH,0.65
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,AJ Barner,REC YDS,25.5,25.5,6,21.0,30.0,HIGH,0.39
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Ryan Flournoy,REC YDS,25.1,24.5,6,20.5,29.5,HIGH,1.14
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Rashid Shaheed,REC YDS,22.8,22.5,5,18.5,27.0,HIGH,0.97
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Brevyn Spann-Ford,REC YDS,13.2,13.5,5,10.0,16.5,HIGH,0.44
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Zach Charbonnet,REC YDS,12.8,12.5,6,10.0,16.0,HIGH,0.53
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Javonte Williams,REC YDS,10.8,10.5,6,8.0,13.5,HIGH,0.7
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Jaxon Smith-Njigba,RECEPTIONS,7.9,7.5,5,7.0,9.0,HIGH,0.11
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,CeeDee Lamb,RECEPTIONS,7.2,7.5,5,6.5,8.0,HIGH,0.05
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,George Pickens,RECEPTIONS,5.1,5.5,5,4.5,6.0,HIGH,0.04
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,AJ Barner,RECEPTIONS,3.0,2.5,5,2.5,3.5,HIGH,0.04
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Cooper Kupp,RECEPTIONS,2.4,2.5,4,2.0,3.0,MED,0.04
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Ryan Flournoy,RECEPTIONS,2.4,2.5,5,2.0,3.0,HIGH,0.02
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Javonte Williams,RECEPTIONS,2.4,2.5,5,2.0,3.0,HIGH,0.03
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Rashid Shaheed,RECEPTIONS,2.1,2.5,4,1.5,2.5,MED,0.05
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Brevyn Spann-Ford,RECEPTIONS,1.9,1.5,4,1.5,2.5,MED,0.0
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Zach Charbonnet,RECEPTIONS,1.9,1.5,5,1.5,2.5,HIGH,0.05
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Tory Horton,RECEPTIONS,0.6,0.5,3,0.0,1.0,MED,0.0
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Zach Charbonnet,RUSH YDS,79.9,79.5,10,70.5,89.0,HIGH,3.31
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Javonte Williams,RUSH YDS,57.5,57.5,10,50.5,64.5,HIGH,0.93
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Emanuel Wilson,RUSH YDS,19.5,19.5,5,16.5,22.5,HIGH,0.58
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Dak Prescott,RUSH YDS,7.9,7.5,5,6.0,10.0,HIGH,0.41
+NFL,Dallas Cowboys @ Seattle Seahawks,2026-12-08T01:15:00Z,Sam Darnold,RUSH YDS,6.5,6.5,6,4.5,8.5,HIGH,0.54
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Josh Allen,PASS TDS,2.0,2.5,5,1.5,2.5,HIGH,0.11
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Tommy DeVito,PASS TDS,1.6,1.5,3,1.0,2.0,MED,0.15
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Josh Allen,PASS YDS,257.5,256.5,5,241.5,273.5,HIGH,5.21
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Tommy DeVito,PASS YDS,244.5,244.5,3,229.5,259.5,MED,1.85
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Khalil Shakir,REC YDS,91.5,91.5,5,79.0,104.0,HIGH,2.83
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Eli Raridon,REC YDS,76.0,75.5,3,65.5,86.5,MED,2.66
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,DJ Moore,REC YDS,50.0,50.5,5,42.5,57.5,HIGH,3.41
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Dalton Kincaid,REC YDS,35.5,35.5,5,29.5,41.5,HIGH,2.09
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Rhamondre Stevenson,REC YDS,25.1,24.5,3,20.5,29.5,MED,1.16
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Mack Hollins,REC YDS,20.3,20.5,3,16.5,24.0,MED,1.39
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Hunter Henry,REC YDS,19.5,19.5,3,15.5,23.5,MED,0.17
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Ty Johnson,REC YDS,12.7,12.5,3,9.5,15.5,MED,2.04
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Dawson Knox,REC YDS,6.8,6.5,4,4.5,9.0,MED,0.55
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,James Cook,REC YDS,4.0,4.0,4,2.0,6.0,MED,0.46
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,DJ Moore,RECEPTIONS,4.0,3.5,3,3.5,4.5,MED,0.03
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Khalil Shakir,RECEPTIONS,3.8,3.5,3,3.0,4.5,MED,0.04
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Dalton Kincaid,RECEPTIONS,3.2,3.5,3,2.5,4.0,MED,0.07
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Ty Johnson,RECEPTIONS,1.7,1.5,3,1.0,2.0,MED,0.16
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Dawson Knox,RECEPTIONS,1.0,0.5,3,0.5,1.5,MED,0.06
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,James Cook,RECEPTIONS,0.9,0.5,3,0.5,1.5,MED,0.01
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,James Cook,RUSH YDS,72.5,72.5,5,64.0,81.0,HIGH,2.32
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Rhamondre Stevenson,RUSH YDS,58.5,58.5,3,51.5,65.5,MED,4.26
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Tommy DeVito,RUSH YDS,33.5,33.5,3,29.0,38.0,MED,0.78
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Josh Allen,RUSH YDS,18.5,18.5,5,15.5,21.5,HIGH,0.79
+NFL,Buffalo Bills @ New England Patriots,2026-12-06T21:25:30Z,Ray Davis,RUSH YDS,4.2,4.0,4,2.5,6.0,MED,0.61
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Bryce Young,PASS TDS,0.9,0.5,4,0.5,1.5,MED,0.06
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Kirk Cousins,PASS YDS,309.3,310.5,4,290.5,328.0,MED,7.04
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Bryce Young,PASS YDS,198.0,198.0,4,185.5,210.5,MED,3.67
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Justin Jefferson,REC YDS,194.5,193.0,4,169.5,219.5,MED,9.27
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Tetairoa McMillan,REC YDS,47.7,47.5,4,40.5,55.0,MED,2.03
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jalen Coker,REC YDS,39.5,39.5,4,33.5,45.5,MED,0.69
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,T.J. Hockenson,REC YDS,36.8,37.5,4,31.0,42.5,MED,1.3
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jordan Addison,REC YDS,28.5,28.5,4,23.5,33.5,MED,1.93
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Tommy Tremble,REC YDS,25.1,24.5,4,20.5,29.5,MED,1.06
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Darren Waller,REC YDS,18.2,18.5,4,14.5,22.0,MED,2.11
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Chuba Hubbard,REC YDS,13.6,13.5,4,10.5,16.5,MED,0.47
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Mitchell Evans,REC YDS,9.3,9.5,4,6.5,12.0,MED,1.19
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Aaron Jones,REC YDS,2.0,2.0,4,0.5,3.5,MED,1.06
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,John Metchie III,REC YDS,5.1,5.0,4,3.0,7.0,MED,1.42
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Justin Jefferson,RECEPTIONS,8.6,8.5,3,7.5,9.5,MED,0.1
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jordan Addison,RECEPTIONS,4.0,3.5,3,3.5,4.5,MED,0.18
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,T.J. Hockenson,RECEPTIONS,3.6,3.5,3,3.0,4.0,MED,0.1
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Tetairoa McMillan,RECEPTIONS,3.7,3.5,3,3.0,4.5,MED,0.18
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jalen Coker,RECEPTIONS,3.2,3.5,3,2.5,4.0,MED,0.1
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Tommy Tremble,RECEPTIONS,2.9,2.5,3,2.5,3.5,MED,0.15
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Chuba Hubbard,RECEPTIONS,2.4,2.5,3,2.0,3.0,MED,0.03
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Darren Waller,RECEPTIONS,1.7,1.5,3,1.0,2.5,MED,0.08
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Mitchell Evans,RECEPTIONS,1.2,1.5,3,0.5,1.5,MED,0.08
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Aaron Jones,RECEPTIONS,0.7,0.5,3,0.5,1.0,MED,0.06
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,John Metchie III,RECEPTIONS,0.7,0.5,3,0.5,1.0,MED,0.03
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Aaron Jones,RUSH YDS,58.8,59.0,4,51.5,66.0,MED,1.26
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Chuba Hubbard,RUSH YDS,53.5,54.0,4,47.0,60.0,MED,1.0
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jordan Mason,RUSH YDS,51.0,51.0,4,44.5,57.5,MED,2.55
+NFL,Carolina Panthers @ Minnesota Vikings,2026-12-06T21:25:55Z,Jonathon Brooks,RUSH YDS,3.7,3.5,3,2.0,5.5,MED,0.69
