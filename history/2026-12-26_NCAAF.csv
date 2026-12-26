@@ -1,0 +1,48 @@
+sport,game,start,player,stat,fair,book_line,books,over_if_pp_at_or_below,under_if_pp_at_or_above,agreement,spread
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Travis Burgess,PASS TDS,1.5,1.5,3,1.0,2.0,MED,0.01
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Travis Burgess,PASS YDS,250.5,250.5,3,235.0,266.0,MED,0.7
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Benjamin Hall,REC YDS,10.5,10.5,3,8.0,13.0,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Aidan Laughery,REC YDS,10.5,10.5,3,8.0,13.0,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Brayden Trimble,REC YDS,48.5,48.5,3,41.0,56.0,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Eddie Kasper,REC YDS,22.5,22.5,3,18.5,26.5,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Shamar Easter,REC YDS,22.5,22.5,3,18.5,26.5,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Jordan Shipp,REC YDS,96.5,96.5,3,83.5,109.5,MED,3.86
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Mason Humphrey,REC YDS,15.5,15.5,3,12.0,19.0,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Trech Kekahuna,REC YDS,36.5,36.5,3,30.5,42.5,MED,0.17
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Demon June,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,1.31
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Benjamin Hall,RUSH YDS,44.5,44.5,3,38.5,50.5,MED,0.0
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Jordan Anderson,RUSH YDS,29.5,29.5,3,25.5,33.5,MED,0.18
+NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Aidan Laughery,RUSH YDS,77.5,77.5,3,68.5,86.5,MED,2.49
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,PASS TDS,0.6,0.5,3,0.0,1.0,MED,0.08
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,PASS TDS,0.8,0.5,3,0.5,1.5,MED,0.02
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,PASS YDS,149.5,149.5,3,139.5,159.5,MED,0.0
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,PASS YDS,145.5,145.5,3,135.5,155.5,MED,3.91
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Owen Sweeney,REC YDS,33.5,33.5,3,28.0,39.0,MED,0.94
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Xayvion Turner-Bradshaw,REC YDS,29.5,29.5,3,24.5,34.5,MED,0.0
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Braylen Naves,REC YDS,36.5,36.5,3,30.5,42.5,MED,1.03
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Justin Ruffin Jr.,REC YDS,40.5,40.5,3,34.0,47.0,MED,0.0
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Jo'Shon Barbie,RUSH YDS,43.5,43.5,3,38.0,49.0,MED,0.94
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Judah Price,RUSH YDS,31.5,31.5,3,27.0,36.0,MED,0.54
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,1.41
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Jayden Clerveaux,RUSH YDS,45.5,45.5,3,39.5,51.5,MED,0.21
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Nick Woodford,RUSH YDS,59.5,59.5,3,52.0,67.0,MED,1.76
+NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,RUSH YDS,28.5,28.5,3,24.5,32.5,MED,0.18
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Max Shikenjanski,PASS TDS,0.7,0.5,3,0.5,1.0,MED,0.01
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Max Shikenjanski,PASS YDS,156.5,156.5,3,146.0,167.0,MED,0.0
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Darius Taylor,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.0
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Josh Derry,REC YDS,69.5,69.5,3,59.5,79.5,MED,1.26
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,TJ Thomas,RUSH YDS,25.5,25.5,3,21.5,29.5,MED,0.06
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Duke Watson,RUSH YDS,64.5,64.5,3,56.5,72.5,MED,0.0
+NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Darius Taylor,RUSH YDS,47.5,47.5,3,41.5,53.5,MED,0.0
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,PASS TDS,1.5,1.5,3,1.0,2.0,MED,0.02
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,PASS YDS,231.5,231.5,3,217.0,246.0,MED,7.54
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Malik Knight,REC YDS,33.5,33.5,3,28.0,39.0,MED,1.02
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Jeremiah Harrison,REC YDS,42.5,42.5,3,36.0,49.0,MED,1.51
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Cole Keller,REC YDS,34.5,34.5,3,29.0,40.0,MED,0.0
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Carson Kent,REC YDS,24.5,24.5,3,20.0,29.0,MED,0.0
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Censere Lee,REC YDS,21.5,21.5,3,17.5,25.5,MED,0.06
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Noah Grevious,REC YDS,24.5,24.5,3,20.0,29.0,MED,0.47
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Cataurus Hicks,REC YDS,36.5,36.5,3,30.5,42.5,MED,0.0
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Corey Scott,REC YDS,62.5,62.5,3,53.5,71.5,MED,0.0
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,RUSH YDS,41.5,41.5,3,36.0,47.0,MED,0.16
+NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Ja'Kyrian Turner,RUSH YDS,43.5,43.5,3,38.0,49.0,MED,0.22
