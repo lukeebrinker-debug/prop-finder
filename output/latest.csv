@@ -1,48 +1,133 @@
 sport,game,start,player,stat,fair,book_line,books,over_if_pp_at_or_below,under_if_pp_at_or_above,agreement,spread
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Travis Burgess,PASS TDS,1.5,1.5,3,1.0,2.0,MED,0.01
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Travis Burgess,PASS YDS,250.5,250.5,3,235.0,266.0,MED,0.7
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Benjamin Hall,REC YDS,10.5,10.5,3,8.0,13.0,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Aidan Laughery,REC YDS,10.5,10.5,3,8.0,13.0,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Brayden Trimble,REC YDS,48.5,48.5,3,41.0,56.0,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Eddie Kasper,REC YDS,22.5,22.5,3,18.5,26.5,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Shamar Easter,REC YDS,22.5,22.5,3,18.5,26.5,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Jordan Shipp,REC YDS,96.5,96.5,3,83.5,109.5,MED,3.86
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Mason Humphrey,REC YDS,15.5,15.5,3,12.0,19.0,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Trech Kekahuna,REC YDS,36.5,36.5,3,30.5,42.5,MED,0.17
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Demon June,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,1.31
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Benjamin Hall,RUSH YDS,44.5,44.5,3,38.5,50.5,MED,0.0
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Jordan Anderson,RUSH YDS,29.5,29.5,3,25.5,33.5,MED,0.18
-NCAAF,Illinois Fighting Illini @ North Carolina Tar Heels,2026-12-26T20:30:00Z,Aidan Laughery,RUSH YDS,77.5,77.5,3,68.5,86.5,MED,2.49
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,PASS TDS,0.6,0.5,3,0.0,1.0,MED,0.08
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,PASS TDS,0.8,0.5,3,0.5,1.5,MED,0.02
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,PASS YDS,149.5,149.5,3,139.5,159.5,MED,0.0
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,PASS YDS,145.5,145.5,3,135.5,155.5,MED,3.91
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Owen Sweeney,REC YDS,33.5,33.5,3,28.0,39.0,MED,0.94
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Xayvion Turner-Bradshaw,REC YDS,29.5,29.5,3,24.5,34.5,MED,0.0
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Braylen Naves,REC YDS,36.5,36.5,3,30.5,42.5,MED,1.03
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Justin Ruffin Jr.,REC YDS,40.5,40.5,3,34.0,47.0,MED,0.0
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Jo'Shon Barbie,RUSH YDS,43.5,43.5,3,38.0,49.0,MED,0.94
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Judah Price,RUSH YDS,31.5,31.5,3,27.0,36.0,MED,0.54
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Carlos Del Rio-Wilson,RUSH YDS,39.5,39.5,3,34.5,44.5,MED,1.41
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Jayden Clerveaux,RUSH YDS,45.5,45.5,3,39.5,51.5,MED,0.21
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Nick Woodford,RUSH YDS,59.5,59.5,3,52.0,67.0,MED,1.76
-NCAAF,Marshall Thundering Herd @ Central Michigan Chippewas,2026-12-26T22:30:00Z,Marcus Beamon,RUSH YDS,28.5,28.5,3,24.5,32.5,MED,0.18
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Max Shikenjanski,PASS TDS,0.7,0.5,3,0.5,1.0,MED,0.01
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Max Shikenjanski,PASS YDS,156.5,156.5,3,146.0,167.0,MED,0.0
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Darius Taylor,REC YDS,17.5,17.5,3,14.0,21.0,MED,0.0
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Josh Derry,REC YDS,69.5,69.5,3,59.5,79.5,MED,1.26
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,TJ Thomas,RUSH YDS,25.5,25.5,3,21.5,29.5,MED,0.06
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Duke Watson,RUSH YDS,64.5,64.5,3,56.5,72.5,MED,0.0
-NCAAF,Minnesota Golden Gophers @ UCF Knights,2026-12-27T00:30:00Z,Darius Taylor,RUSH YDS,47.5,47.5,3,41.5,53.5,MED,0.0
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,PASS TDS,1.5,1.5,3,1.0,2.0,MED,0.02
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,PASS YDS,231.5,231.5,3,217.0,246.0,MED,7.54
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Malik Knight,REC YDS,33.5,33.5,3,28.0,39.0,MED,1.02
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Jeremiah Harrison,REC YDS,42.5,42.5,3,36.0,49.0,MED,1.51
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Cole Keller,REC YDS,34.5,34.5,3,29.0,40.0,MED,0.0
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Carson Kent,REC YDS,24.5,24.5,3,20.0,29.0,MED,0.0
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Censere Lee,REC YDS,21.5,21.5,3,17.5,25.5,MED,0.06
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Noah Grevious,REC YDS,24.5,24.5,3,20.0,29.0,MED,0.47
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Cataurus Hicks,REC YDS,36.5,36.5,3,30.5,42.5,MED,0.0
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Corey Scott,REC YDS,62.5,62.5,3,53.5,71.5,MED,0.0
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,JC Evans,RUSH YDS,41.5,41.5,3,36.0,47.0,MED,0.16
-NCAAF,James Madison Dukes @ Pittsburgh Panthers,2026-12-26T19:03:38Z,Ja'Kyrian Turner,RUSH YDS,43.5,43.5,3,38.0,49.0,MED,0.22
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Fernando Mendoza,PASS TDS,1.7,1.5,6,1.0,2.0,HIGH,0.02
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Cam Ward,PASS TDS,1.6,1.5,6,1.0,2.0,HIGH,0.05
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Cam Ward,PASS YDS,239.4,236.5,12,224.5,254.5,HIGH,3.06
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Fernando Mendoza,PASS YDS,232.9,232.5,12,218.5,247.5,HIGH,3.62
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Brock Bowers,REC YDS,81.8,82.0,10,70.5,93.0,HIGH,3.59
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Elic Ayomanor,REC YDS,54.5,54.0,10,46.5,62.5,HIGH,0.64
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Xavier Restrepo,REC YDS,49.6,49.5,10,42.0,57.0,HIGH,0.82
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Tre Tucker,REC YDS,39.8,37.5,10,33.5,46.0,HIGH,1.83
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Gunnar Helm,REC YDS,37.5,36.5,10,31.5,43.5,HIGH,0.55
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Ashton Jeanty,REC YDS,35.8,35.5,10,30.0,41.5,HIGH,1.49
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Calvin Ridley,REC YDS,27.5,27.5,6,22.5,32.5,HIGH,0.77
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Jack Bech,REC YDS,23.0,23.0,6,19.0,27.0,HIGH,0.96
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Tony Pollard,REC YDS,16.5,16.5,6,13.0,20.0,HIGH,0.56
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Jalen Nailor,REC YDS,15.2,15.5,5,12.0,18.5,HIGH,0.49
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Daniel Bellinger,REC YDS,10.2,10.5,6,7.5,13.0,HIGH,0.69
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Ian Thomas,REC YDS,7.4,7.5,4,5.0,10.0,MED,0.76
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Brock Bowers,RECEPTIONS,6.4,6.5,5,5.5,7.0,HIGH,0.08
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Xavier Restrepo,RECEPTIONS,5.4,5.5,5,4.5,6.0,HIGH,0.06
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Elic Ayomanor,RECEPTIONS,4.3,4.5,5,3.5,5.0,HIGH,0.05
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Gunnar Helm,RECEPTIONS,4.2,4.5,5,3.5,5.0,HIGH,0.04
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Ashton Jeanty,RECEPTIONS,3.9,3.5,5,3.0,4.5,HIGH,0.07
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Tony Pollard,RECEPTIONS,2.9,3.5,5,2.5,3.5,HIGH,0.02
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Tre Tucker,RECEPTIONS,2.8,2.5,5,2.0,3.5,HIGH,0.03
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Jack Bech,RECEPTIONS,2.3,2.5,5,1.5,3.0,HIGH,0.01
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Calvin Ridley,RECEPTIONS,2.1,2.5,5,1.5,2.5,HIGH,0.01
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Daniel Bellinger,RECEPTIONS,1.6,1.5,5,1.0,2.0,HIGH,0.02
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Jalen Nailor,RECEPTIONS,1.5,1.5,5,1.0,2.0,HIGH,0.04
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Ian Thomas,RECEPTIONS,1.1,1.5,4,0.5,1.5,MED,0.1
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Tony Pollard,RUSH YDS,91.0,91.0,10,80.5,101.5,HIGH,4.02
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Ashton Jeanty,RUSH YDS,49.0,48.5,10,43.0,55.0,HIGH,1.32
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Mike Washington Jr.,RUSH YDS,37.5,37.5,10,32.5,42.5,HIGH,0.94
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Fernando Mendoza,RUSH YDS,19.8,20.0,6,16.5,23.0,HIGH,0.93
+NFL,Tennessee Titans @ Las Vegas Raiders,2026-12-27T21:05:00Z,Cam Ward,RUSH YDS,14.5,14.5,6,12.0,17.0,HIGH,1.05
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Brock Purdy,PASS TDS,1.6,1.5,6,1.0,2.0,HIGH,0.04
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Patrick Mahomes,PASS TDS,1.4,1.5,6,1.0,2.0,HIGH,0.03
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Brock Purdy,PASS YDS,255.3,255.5,12,239.5,271.0,HIGH,2.03
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Patrick Mahomes,PASS YDS,246.2,242.5,12,231.0,261.5,HIGH,2.74
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,George Kittle,REC YDS,68.5,68.0,10,58.5,78.5,HIGH,1.82
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Travis Kelce,REC YDS,59.3,59.5,10,50.5,68.0,HIGH,1.2
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Keenan Allen,REC YDS,44.6,44.5,10,37.5,51.5,HIGH,0.81
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Christian McCaffrey,REC YDS,43.5,42.5,10,37.0,50.5,HIGH,0.99
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Rashee Rice,REC YDS,38.0,37.5,10,32.0,44.0,HIGH,0.41
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Josh Downs,REC YDS,37.4,36.5,10,31.5,43.5,HIGH,0.82
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Jordan Watkins,REC YDS,31.8,31.5,10,26.5,37.0,HIGH,0.75
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Cyrus Allen,REC YDS,17.5,17.5,6,14.0,21.0,HIGH,0.75
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Demarcus Robinson,REC YDS,17.9,17.5,6,14.5,21.5,HIGH,0.82
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kenneth Walker III,REC YDS,17.4,17.5,6,14.0,21.0,HIGH,0.52
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Noah Gray,REC YDS,15.4,15.5,6,12.0,19.0,HIGH,0.36
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Xavier Worthy,REC YDS,12.1,12.5,6,9.0,15.0,HIGH,0.79
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Emmett Johnson,REC YDS,9.4,9.5,4,7.0,12.0,MED,0.23
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kyle Juszczyk,REC YDS,7.6,7.5,4,5.0,10.0,MED,0.11
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Brandin Cooks,REC YDS,2.5,2.5,4,0.5,4.5,MED,0.99
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,George Kittle,RECEPTIONS,5.5,5.5,5,4.5,6.0,HIGH,0.07
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Travis Kelce,RECEPTIONS,5.0,5.5,5,4.5,5.5,HIGH,0.05
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Keenan Allen,RECEPTIONS,4.4,4.5,5,3.5,5.0,HIGH,0.09
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Christian McCaffrey,RECEPTIONS,4.4,4.5,4,3.5,5.0,MED,0.03
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Rashee Rice,RECEPTIONS,3.6,3.5,5,3.0,4.0,HIGH,0.05
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Josh Downs,RECEPTIONS,3.2,3.5,5,2.5,4.0,HIGH,0.04
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kenneth Walker III,RECEPTIONS,2.7,2.5,5,2.0,3.5,HIGH,0.08
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Jordan Watkins,RECEPTIONS,2.3,2.5,5,2.0,3.0,HIGH,0.04
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Noah Gray,RECEPTIONS,1.8,1.5,5,1.5,2.5,HIGH,0.06
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Cyrus Allen,RECEPTIONS,1.5,1.5,5,1.0,2.0,HIGH,0.04
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Demarcus Robinson,RECEPTIONS,1.5,1.5,5,1.0,2.0,HIGH,0.02
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Emmett Johnson,RECEPTIONS,1.3,1.5,4,1.0,2.0,MED,0.01
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Xavier Worthy,RECEPTIONS,1.3,1.5,5,1.0,2.0,HIGH,0.02
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kyle Juszczyk,RECEPTIONS,1.1,1.5,4,0.5,1.5,MED,0.0
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Brandin Cooks,RECEPTIONS,0.6,0.5,3,0.0,1.0,MED,0.01
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kenneth Walker III,RUSH YDS,77.6,77.5,10,68.5,86.5,HIGH,3.57
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Christian McCaffrey,RUSH YDS,59.2,58.5,10,52.0,66.5,HIGH,1.63
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Kaelon Black,RUSH YDS,27.7,27.5,10,23.5,31.5,HIGH,0.74
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Brock Purdy,RUSH YDS,17.1,17.5,6,14.0,20.0,HIGH,0.76
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Patrick Mahomes,RUSH YDS,11.5,11.5,6,9.0,14.0,HIGH,0.82
+NFL,San Francisco 49ers @ Kansas City Chiefs,2026-12-27T21:25:00Z,Emmett Johnson,RUSH YDS,8.4,8.5,5,6.5,10.5,HIGH,0.75
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Trevor Lawrence,PASS TDS,1.9,1.5,6,1.5,2.5,HIGH,0.05
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Dak Prescott,PASS TDS,1.8,1.5,6,1.5,2.5,HIGH,0.06
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Dak Prescott,PASS YDS,268.8,268.5,12,252.5,285.5,HIGH,2.35
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Trevor Lawrence,PASS YDS,259.2,258.5,12,243.0,275.0,HIGH,2.82
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,CeeDee Lamb,REC YDS,88.8,88.5,10,76.5,101.0,HIGH,4.74
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Parker Washington,REC YDS,79.5,79.5,10,68.5,90.5,HIGH,3.38
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,George Pickens,REC YDS,73.7,73.5,10,63.5,84.0,HIGH,1.76
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Jakobi Meyers,REC YDS,48.7,48.0,10,41.5,56.0,HIGH,1.18
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Ryan Flournoy,REC YDS,30.1,30.0,6,25.0,35.0,HIGH,0.34
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brenton Strange,REC YDS,29.7,29.5,6,24.5,35.0,HIGH,0.22
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brevyn Spann-Ford,REC YDS,16.7,16.5,6,13.0,20.0,HIGH,0.62
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Josh Cameron,REC YDS,16.5,16.5,6,13.0,20.0,HIGH,0.44
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Bhayshul Tuten,REC YDS,14.4,14.0,6,11.0,17.5,HIGH,0.45
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brian Thomas Jr,REC YDS,14.1,14.5,6,11.0,17.5,HIGH,0.65
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Javonte Williams,REC YDS,12.5,12.5,6,9.5,15.5,HIGH,0.2
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Nate Boerkircher,REC YDS,7.7,7.5,5,5.5,10.0,HIGH,0.25
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,KaVontae Turpin,REC YDS,6.5,6.5,4,4.5,8.5,MED,0.43
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,CeeDee Lamb,RECEPTIONS,7.1,7.5,5,6.5,8.0,HIGH,0.09
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,George Pickens,RECEPTIONS,5.4,5.5,5,4.5,6.0,HIGH,0.04
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Parker Washington,RECEPTIONS,5.0,5.5,5,4.5,6.0,HIGH,0.05
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Jakobi Meyers,RECEPTIONS,3.8,3.5,5,3.0,4.5,HIGH,0.08
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Ryan Flournoy,RECEPTIONS,3.1,3.5,5,2.5,3.5,HIGH,0.02
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brenton Strange,RECEPTIONS,2.6,2.5,5,2.0,3.0,HIGH,0.06
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Javonte Williams,RECEPTIONS,2.4,2.5,5,2.0,3.0,HIGH,0.04
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brevyn Spann-Ford,RECEPTIONS,2.2,2.5,5,1.5,2.5,HIGH,0.02
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Bhayshul Tuten,RECEPTIONS,1.8,1.5,5,1.0,2.5,HIGH,0.03
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Josh Cameron,RECEPTIONS,1.5,1.5,4,1.0,2.0,MED,0.01
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Brian Thomas Jr,RECEPTIONS,1.2,1.5,5,1.0,1.5,HIGH,0.01
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Nate Boerkircher,RECEPTIONS,0.8,0.5,4,0.5,1.5,MED,0.04
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,KaVontae Turpin,RECEPTIONS,0.7,0.5,4,0.5,1.0,MED,0.02
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Bhayshul Tuten,RUSH YDS,67.3,67.5,10,59.5,75.5,HIGH,2.97
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Javonte Williams,RUSH YDS,53.5,53.5,10,47.0,60.0,HIGH,1.4
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,J.K. Dobbins,RUSH YDS,32.1,32.5,10,27.5,36.5,HIGH,0.57
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Dak Prescott,RUSH YDS,13.7,13.5,6,11.0,16.5,HIGH,0.47
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Trevor Lawrence,RUSH YDS,11.5,11.5,6,9.0,14.0,HIGH,0.37
+NFL,Jacksonville Jaguars @ Dallas Cowboys,2026-12-28T01:20:00Z,Chris Rodriguez Jr.,RUSH YDS,9.2,9.0,4,7.0,11.5,MED,0.35
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jared Goff,PASS TDS,2.0,2.5,6,1.5,2.5,HIGH,0.01
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,J.J. McCarthy,PASS TDS,1.3,1.5,6,1.0,1.5,HIGH,0.03
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jared Goff,PASS YDS,256.0,256.5,12,240.0,272.0,HIGH,1.79
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,J.J. McCarthy,PASS YDS,224.8,224.0,12,210.5,239.0,HIGH,1.69
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Amon-Ra St. Brown,REC YDS,74.3,74.5,9,64.0,85.0,HIGH,1.67
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Malik Nabers,REC YDS,69.5,69.5,10,59.5,79.5,HIGH,2.07
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Isaiah Likely,REC YDS,55.5,54.5,10,47.5,63.5,HIGH,1.81
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Malachi Fields,REC YDS,38.7,38.5,10,32.5,45.0,HIGH,0.77
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jahmyr Gibbs,REC YDS,35.6,35.5,9,30.0,41.5,HIGH,0.39
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Cam Skattebo,REC YDS,9.1,9.5,6,6.5,11.5,HIGH,0.61
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Tyrone Tracy Jr.,REC YDS,7.8,7.5,6,5.5,10.0,HIGH,0.47
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Amon-Ra St. Brown,RECEPTIONS,6.4,6.5,4,5.5,7.0,MED,0.08
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Malik Nabers,RECEPTIONS,5.6,5.5,5,5.0,6.5,HIGH,0.05
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Isaiah Likely,RECEPTIONS,4.7,4.5,5,4.0,5.5,HIGH,0.06
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jahmyr Gibbs,RECEPTIONS,4.3,4.5,4,3.5,5.0,MED,0.02
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Malachi Fields,RECEPTIONS,2.7,2.5,5,2.0,3.5,HIGH,0.03
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Cam Skattebo,RECEPTIONS,1.4,1.5,5,1.0,2.0,HIGH,0.02
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Tyrone Tracy Jr.,RECEPTIONS,1.3,1.5,5,1.0,2.0,HIGH,0.02
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jahmyr Gibbs,RUSH YDS,104.9,104.5,10,93.0,117.0,HIGH,5.19
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Cam Skattebo,RUSH YDS,48.8,48.5,10,42.5,55.0,HIGH,1.1
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Tyrone Tracy Jr.,RUSH YDS,23.6,23.0,6,20.0,27.0,HIGH,0.89
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,J.J. McCarthy,RUSH YDS,13.5,13.5,6,11.0,16.0,HIGH,0.38
+NFL,New York Giants @ Detroit Lions,2026-12-29T01:15:00Z,Jared Goff,RUSH YDS,2.8,2.5,5,1.5,4.5,HIGH,0.64
